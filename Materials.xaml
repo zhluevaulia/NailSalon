@@ -1,42 +1,88 @@
 ﻿<Window x:Class="NailSalon.Materials"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:NailSalon"
-        mc:Ignorable="d"
         xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
         Style="{StaticResource MaterialDesignWindow}"
-        Title="Материалы" Height="600" Width="1000" WindowStyle="ToolWindow">
-    <Grid Background="Gray">
-        <Border MinWidth="400" Height="500" Margin="25 15 515 15" Background="LightGray" MaxWidth="500" VerticalAlignment="Top">
-                <StackPanel>
-                <TextBlock Text="Маркировка:" FontSize="25" Margin="20 10 20 5"/>
-                <TextBox x:Name="TextBoxМаркировка" Height="40" Margin="20 0 20 10"/>
-                <TextBlock Text="Цена:" FontSize="25" Margin="20 0 20 5"/>
-                <TextBox x:Name="TextBoxЦена" Height="40" Margin="20 0 20 10"/>
-                <TextBlock Text="Годен до:" FontSize="25" Margin="20 0 20 5"/>
-                <TextBox x:Name="TextBoxГоденДо" Height="40" Margin="20 0 20 10"/>
-                <TextBlock Text="Цена за использование:" FontSize="25" Margin="20 0 20 5"/>
-                <TextBox x:Name="TextBoxЦенаЗаИспользование" Height="40" Margin="20 0 20 10"/>
-                <Grid Margin="20 60 20 10">
-                    <Button Click="Button_reg_Click" VerticalAlignment="Center" Height="50" FontSize="20">Принять материал</Button>
-                </Grid>
-            </StackPanel>
-            </Border>
+        Title="Материалы" Height="600" Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
 
-        <Border Background="LightGray" MinHeight="500" MinWidth="400" MaxWidth="500" Margin="515 15 25 15" VerticalAlignment="Top">
-            <StackPanel>
-                <TextBlock Text="Маркировка:" FontSize="30" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="25 10 20 0"/>
-                <TextBox materialDesign:HintAssist.Hint="поиск..." Style="{StaticResource MaterialDesignFloatingHintTextBox}" Margin="20 0 20 0"/>
-                <ListView x:Name="ListViewMaterials" Margin="20 10 20 0" MinHeight="240" MaxHeight="340" SelectionChanged="ListViewMaterials_SelectionChanged"/>
-                <Grid Margin="20 90 20 10">
-                    <Button Height="50" VerticalAlignment="Center" FontSize="20">Списать материал</Button>
-                </Grid>
-            </StackPanel>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#9575CD" Height="55">
+            <TextBlock Text="Учёт материалов" FontSize="20" FontWeight="SemiBold" Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center"/>
         </Border>
-        <Grid Margin="20 5 20 10">
-            <Button Click="Button_Well_Click" Height="50" VerticalAlignment="Bottom" FontSize="20">Готово</Button>
-        </Grid>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto">
+            <Grid Margin="25">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Левая панель - добавление материала -->
+                <Border Grid.Column="0" Style="{StaticResource Card}" Margin="0,0,15,0">
+                    <StackPanel Margin="25">
+                        <TextBlock Text="Приём материала" FontSize="18" FontWeight="SemiBold" Foreground="#4A148C" Margin="0,0,0,20"/>
+
+                        <TextBlock Text="Маркировка" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,0,0,5"/>
+                        <TextBox x:Name="TextBoxМаркировка" Height="40" materialDesign:HintAssist.Hint="Гель-лак №123" Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+
+                        <TextBlock Text="Цена" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,15,0,5"/>
+                        <TextBox x:Name="TextBoxЦена" Height="40" materialDesign:HintAssist.Hint="500 ₽" Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+
+                        <TextBlock Text="Годен до" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,15,0,5"/>
+                        <TextBox x:Name="TextBoxГоденДо" Height="40" materialDesign:HintAssist.Hint="31.12.2025" Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+
+                        <TextBlock Text="Цена за использование" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,15,0,5"/>
+                        <TextBox x:Name="TextBoxЦенаЗаИспользование" Height="40" materialDesign:HintAssist.Hint="50 ₽" Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+
+                        <Button Click="Button_reg_Click" Style="{StaticResource PurpleButton}" Margin="0,25,0,0">Принять материал</Button>
+                    </StackPanel>
+                </Border>
+
+                <!-- Правая панель - список материалов -->
+                <Border Grid.Column="1" Style="{StaticResource Card}" Margin="15,0,0,0">
+                    <StackPanel>
+                        <TextBlock Text="Список материалов" FontSize="18" FontWeight="SemiBold" Foreground="#4A148C" Margin="15,15,15,10"/>
+
+                        <!-- Поле поиска -->
+                        <TextBox x:Name="SearchBox" Height="35" Margin="15,0,15,10" 
+                                 materialDesign:HintAssist.Hint="Поиск по маркировке..."
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 TextChanged="SearchBox_TextChanged"/>
+
+                        <ListView x:Name="ListViewMaterials" Margin="10" MinHeight="350" MaxHeight="350" SelectionChanged="ListViewMaterials_SelectionChanged">
+                            <ListView.ItemTemplate>
+                                <DataTemplate>
+                                    <Border BorderBrush="#E0E0E0" BorderThickness="0,0,0,1" Padding="10">
+                                        <StackPanel>
+                                            <TextBlock Text="{Binding маркировка}" FontWeight="SemiBold" FontSize="14" Foreground="#333"/>
+                                            <TextBlock Text="Цена: {Binding цена}" FontSize="12" Foreground="#9575CD"/>
+                                            <TextBlock Text="Годен до: {Binding годен_до}" FontSize="11" Foreground="Gray"/>
+                                            <TextBlock Text="Цена за использование: {Binding цена_за_использование}" FontSize="11" Foreground="Gray"/>
+                                        </StackPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+
+                        <!-- Кнопка списания -->
+                        <Button Click="DeleteMaterial_Click" Style="{StaticResource PurpleButton}" Margin="15,10,15,15">Списать выбранный материал</Button>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </ScrollViewer>
+
+        <Border Grid.Row="2" Background="Transparent" Height="60">
+            <Button Click="Button_Back_Click" Style="{StaticResource BackButton}" HorizontalAlignment="Left" Margin="20,0,0,10">
+                ← Назад
+            </Button>
+        </Border>
     </Grid>
 </Window>

@@ -1,33 +1,29 @@
-﻿namespace NailSalon
+﻿using System;
+
+namespace NailSalon
 {
-    class клиенты
+    public class клиенты
     {
         public int ID { get; set; }
-        private string фио { get; set; }
-        private string Телефон { get; set; }
-
-        public string ФИО
-        {
-            get { return фио; }
-            set { фио = value; }
-        }
-
-        public string телефон
-        {
-            get { return Телефон; }
-            set { Телефон = value; }
-        }
+        public string ФИО { get; set; }
+        public string телефон { get; set; }
+        public DateTime? ДатаРождения { get; set; }
+        public string Email { get; set; }
+        public string Адрес { get; set; }
+        public DateTime? ДатаПервойЗаписи { get; set; }
+        public int КоличествоПосещений { get; set; }
+        public decimal Скидка { get; set; }
+        public string Комментарии { get; set; }
 
         public клиенты() { }
-        public клиенты(string фио, string Телефон)
+
+        public клиенты(string фио, string телефон)
         {
             this.ФИО = фио;
-            this.телефон = Телефон;
+            this.телефон = телефон;
+            this.ДатаПервойЗаписи = DateTime.Today;
+            this.КоличествоПосещений = 0;
+            this.Скидка = 0;
         }
-
-        /*public override string ToString()
-        {
-            return ФИО + " Телефон" + телефон;
-        }*/
     }
 }

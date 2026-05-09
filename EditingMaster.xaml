@@ -1,24 +1,78 @@
 ﻿<Window x:Class="NailSalon.EditingMaster"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:NailSalon"
-        mc:Ignorable="d"
         xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
         Style="{StaticResource MaterialDesignWindow}"
-        Title="Редактирование" Height="300" Width="400" WindowStyle="ToolWindow">
-    <Grid Background="Gray">
-        <Border Width="350" Height="250" Padding="20">
-            <StackPanel>
-                <TextBlock Text="Фамилия и имя:" FontSize="20"/>
-                <TextBox x:Name="TextBoxФИО" Height="35" PreviewTextInput="TextBoxФИО_PreviewTextInput"/>
-                <TextBlock Text="Телефон:" FontSize="20" Margin="0 10 0 0"/>
-                <TextBox x:Name="TextBoxтелефон" Height="35"/>
-                <Grid Margin="20">
-                    <Button Click="Button_reg_Click" Height="35" FontSize="15">Сохранить</Button>
-                </Grid>
-            </StackPanel>
+        Title="Добавление мастера" Height="600" Width="550"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5"
+        Loaded="Window_Loaded">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- ScrollViewer с ограничением по высоте -->
+        <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <Border Background="White" CornerRadius="12" Margin="20">
+                <Border.Effect>
+                    <DropShadowEffect BlurRadius="10" ShadowDepth="2" Opacity="0.1" Color="#9575CD"/>
+                </Border.Effect>
+                <StackPanel Margin="25">
+                    <TextBlock Text="Новый мастер" FontSize="20" FontWeight="SemiBold" Foreground="#4A148C" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                    <TextBlock Text="Фамилия и имя*" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,0,0,5"/>
+                    <TextBox x:Name="TextBoxФИО" Height="38" 
+                             materialDesign:HintAssist.Hint="Введите фамилию и имя"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             PreviewTextInput="TextBoxФИО_PreviewTextInput"/>
+
+                    <TextBlock Text="Телефон*" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,15,0,5"/>
+                    <TextBox x:Name="TextBoxтелефон" Height="38" 
+                             ToolTip="Введите 11 цифр, например 89123456789"
+                             materialDesign:HintAssist.Hint="Введите номер телефона"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             PreviewTextInput="TextBoxтелефон_PreviewTextInput"/>
+
+                    <TextBlock Text="Специализация" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,15,0,5"/>
+                    <TextBox x:Name="TextBoxСпециализация" Height="38" 
+                             materialDesign:HintAssist.Hint="Например: маникюр, педикюр"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+
+                    <TextBlock Text="Стаж (лет)" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,15,0,5"/>
+                    <TextBox x:Name="TextBoxСтаж" Height="38" 
+                             materialDesign:HintAssist.Hint="0"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+
+                    <TextBlock Text="Дата трудоустройства" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,15,0,5"/>
+                    <DatePicker x:Name="DatePickerДатаТрудоустройства" Height="38"/>
+
+                    <TextBlock Text="График работы" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,15,0,5"/>
+                    <TextBox x:Name="TextBoxГрафик" Height="38" 
+                             materialDesign:HintAssist.Hint="Например: Пн-Сб 10:00-19:00"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+
+                    <TextBlock Text="Рейтинг" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,15,0,5"/>
+                    <TextBox x:Name="TextBoxРейтинг" Height="38" 
+                             materialDesign:HintAssist.Hint="0.0"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"/>
+
+                    <Button Click="SavePerson_Click" Height="42" Margin="0,25,0,25"
+                            Background="#9575CD" Foreground="White" 
+                            BorderBrush="#7E57C2" BorderThickness="1"
+                            Cursor="Hand" FontSize="15">
+                        Сохранить
+                    </Button>
+                </StackPanel>
+            </Border>
+        </ScrollViewer>
+
+        <Border Grid.Row="1" Background="Transparent" Height="60">
+            <Button Click="Button_Back_Click" Style="{StaticResource BackButton}" HorizontalAlignment="Left" Margin="20,0,0,10">
+                ← Назад
+            </Button>
         </Border>
     </Grid>
 </Window>

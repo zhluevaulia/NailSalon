@@ -83,12 +83,15 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
-    <Compile Include="AppContext.cs" />
+    <Compile Include="DatabaseHelper.cs" />
     <Compile Include="EditingClient.xaml.cs">
       <DependentUpon>EditingClient.xaml</DependentUpon>
     </Compile>
     <Compile Include="EditingMaster.xaml.cs">
       <DependentUpon>EditingMaster.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Login.xaml.cs">
+      <DependentUpon>Login.xaml</DependentUpon>
     </Compile>
     <Compile Include="Main.xaml.cs">
       <DependentUpon>Main.xaml</DependentUpon>
@@ -96,15 +99,18 @@
     <Compile Include="Materials.xaml.cs">
       <DependentUpon>Materials.xaml</DependentUpon>
     </Compile>
+    <Compile Include="Session.cs" />
     <Compile Include="Timetable.xaml.cs">
       <DependentUpon>Timetable.xaml</DependentUpon>
     </Compile>
     <Compile Include="Wellcome.xaml.cs">
       <DependentUpon>Wellcome.xaml</DependentUpon>
     </Compile>
+    <Compile Include="Записи.cs" />
     <Compile Include="клиенты.cs" />
     <Compile Include="мастера.cs" />
     <Compile Include="материалы.cs" />
+    <Compile Include="Пользователь.cs" />
     <Page Include="Client.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
@@ -114,6 +120,10 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="EditingMaster.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Login.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -178,9 +188,6 @@
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
-    </None>
-    <None Include="Salon.db">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
   </ItemGroup>
   <ItemGroup>

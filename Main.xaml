@@ -1,92 +1,128 @@
 ﻿<Window x:Class="NailSalon.Main"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:NailSalon"
-        mc:Ignorable="d"
         xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
         Style="{StaticResource MaterialDesignWindow}"
-        Title="Главная" Height="600" Width="1000" WindowStyle="ToolWindow">
-    <Grid Background="Gray">
-        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="20">
-            <StackPanel>
-                <Image Height="140" Width="180"/>
-                <TextBlock Text="Педикюр без покрытия" Height="50" Width="160" HorizontalAlignment="Center"/>
-                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
-                    <Button Click="Button_order_Click" Content="Записать"/>
-                </Grid>
-            </StackPanel>
+        Title="Выбор услуги" Height="600" Width="900"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#9575CD" Height="55">
+            <TextBlock Text="Выберите услугу" FontSize="20" FontWeight="SemiBold" Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center"/>
         </Border>
 
-        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="20">
-            <StackPanel>
-                <Image Height="140" Width="180"/>
-                <TextBlock Text="Педикюр + гель лак" Height="50" Width="160" HorizontalAlignment="Center"/>
-                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
-                    <Button Click="Button_o_Click" Content="Записать"/>
-                </Grid>
-            </StackPanel>
-        </Border>
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <WrapPanel HorizontalAlignment="Center" Margin="20">
 
-        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Top"  Margin="250,20,500,0">
-            <StackPanel>
-                <Image Height="140" Width="180"/>
-                <TextBlock Text="Маникюр без покрытия" Height="50" Width="160" HorizontalAlignment="Center"/>
-                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
-                    <Button Click="Button_orde_Click" Content="Записать"/>
-                </Grid>
-            </StackPanel>
-        </Border>
+                <Border Width="200" Height="240" Margin="12" Background="White" CornerRadius="12" Cursor="Hand" MouseLeftButtonDown="Button_order_Click">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="6" ShadowDepth="1" Opacity="0.08"/>
+                    </Border.Effect>
+                    <StackPanel>
+                        <materialDesign:PackIcon Kind="FootPrint" Width="50" Height="50" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,25,0,0"/>
+                        <TextBlock Text="Педикюр без покрытия" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" TextAlignment="Center" Margin="10,15,10,0" Foreground="#333"/>
+                        <TextBlock Text="1500 ₽" FontSize="13" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+                        <TextBlock Text="~ 60 мин" FontSize="11" Foreground="Gray" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
 
-        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Bottom" Margin="250 0 500 20">
-            <StackPanel>
-                <Image Height="140" Width="180"/>
-                <TextBlock Text="Наращивание" Height="50" Width="160" HorizontalAlignment="Center"/>
-                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
-                    <Button Click="Button_orders_Click" Content="Записать"/>
-                </Grid>
-            </StackPanel>
-        </Border>
+                <Border Width="200" Height="240" Margin="12" Background="White" CornerRadius="12" Cursor="Hand" MouseLeftButtonDown="Button_o_Click">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="6" ShadowDepth="1" Opacity="0.08"/>
+                    </Border.Effect>
+                    <StackPanel>
+                        <materialDesign:PackIcon Kind="FootPrint" Width="50" Height="50" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,25,0,0"/>
+                        <TextBlock Text="Педикюр + гель лак" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" TextAlignment="Center" Margin="10,15,10,0" Foreground="#333"/>
+                        <TextBlock Text="2500 ₽" FontSize="13" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+                        <TextBlock Text="~ 90 мин" FontSize="11" Foreground="Gray" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
 
-        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Top" Margin="500 20 250 0">
-            <StackPanel>
-                <Image Height="140" Width="180"/>
-                <TextBlock Text="Маникюр + гель лак" Height="50" Width="160" HorizontalAlignment="Center"/>
-                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
-                    <Button Click="Button_ord_Click" Content="Записать"/>
-                </Grid>
-            </StackPanel>
-        </Border>
+                <Border Width="200" Height="240" Margin="12" Background="White" CornerRadius="12" Cursor="Hand" MouseLeftButtonDown="Button_orde_Click">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="6" ShadowDepth="1" Opacity="0.08"/>
+                    </Border.Effect>
+                    <StackPanel>
+                        <materialDesign:PackIcon Kind="HandPeace" Width="50" Height="50" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,25,0,0"/>
+                        <TextBlock Text="Маникюр без покрытия" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" TextAlignment="Center" Margin="10,15,10,0" Foreground="#333"/>
+                        <TextBlock Text="1200 ₽" FontSize="13" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+                        <TextBlock Text="~ 60 мин" FontSize="11" Foreground="Gray" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
 
-        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Bottom" Margin="500 0 250 20">
-            <StackPanel>
-                <Image Height="140" Width="180"/>
-                <TextBlock Text="Снятие" Height="50" Width="160" HorizontalAlignment="Center"/>
-                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
-                    <Button Click="Button_orderss_Click" Content="Записать"/>
-                </Grid>
-            </StackPanel>
-        </Border>
+                <Border Width="200" Height="240" Margin="12" Background="White" CornerRadius="12" Cursor="Hand" MouseLeftButtonDown="Button_ord_Click">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="6" ShadowDepth="1" Opacity="0.08"/>
+                    </Border.Effect>
+                    <StackPanel>
+                        <materialDesign:PackIcon Kind="HandPeace" Width="50" Height="50" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,25,0,0"/>
+                        <TextBlock Text="Маникюр + гель лак" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" TextAlignment="Center" Margin="10,15,10,0" Foreground="#333"/>
+                        <TextBlock Text="2000 ₽" FontSize="13" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+                        <TextBlock Text="~ 90 мин" FontSize="11" Foreground="Gray" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
 
-        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Top" HorizontalAlignment="Right" Margin="20">
-            <StackPanel>
-                <Image Height="140" Width="180"/>
-                <TextBlock Text="Френч/втирка" Height="50" Width="160" HorizontalAlignment="Center"/>
-                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
-                    <Button Click="Button_or_Click" Content="Записать"/>
-                </Grid>
-            </StackPanel>
-        </Border>
+                <Border Width="200" Height="240" Margin="12" Background="White" CornerRadius="12" Cursor="Hand" MouseLeftButtonDown="Button_orders_Click">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="6" ShadowDepth="1" Opacity="0.08"/>
+                    </Border.Effect>
+                    <StackPanel>
+                        <materialDesign:PackIcon Kind="Nail" Width="50" Height="50" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,25,0,0"/>
+                        <TextBlock Text="Наращивание" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" TextAlignment="Center" Margin="10,15,10,0" Foreground="#333"/>
+                        <TextBlock Text="3000 ₽" FontSize="13" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+                        <TextBlock Text="~ 120 мин" FontSize="11" Foreground="Gray" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
 
-        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Bottom" HorizontalAlignment="Right" Margin="20">
-            <StackPanel>
-                <Image Height="140" Width="180"/>
-                <TextBlock Text="Дизайн" Height="50" Width="160" HorizontalAlignment="Center"/>
-                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
-                    <Button Click="Button_Ordersss_Click" Content="Записать"/>
-                </Grid>
-            </StackPanel>
+                <Border Width="200" Height="240" Margin="12" Background="White" CornerRadius="12" Cursor="Hand" MouseLeftButtonDown="Button_orderss_Click">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="6" ShadowDepth="1" Opacity="0.08"/>
+                    </Border.Effect>
+                    <StackPanel>
+                        <materialDesign:PackIcon Kind="Nail" Width="50" Height="50" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,25,0,0"/>
+                        <TextBlock Text="Снятие" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" TextAlignment="Center" Margin="10,15,10,0" Foreground="#333"/>
+                        <TextBlock Text="800 ₽" FontSize="13" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+                        <TextBlock Text="~ 30 мин" FontSize="11" Foreground="Gray" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Width="200" Height="240" Margin="12" Background="White" CornerRadius="12" Cursor="Hand" MouseLeftButtonDown="Button_or_Click">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="6" ShadowDepth="1" Opacity="0.08"/>
+                    </Border.Effect>
+                    <StackPanel>
+                        <materialDesign:PackIcon Kind="Brush" Width="50" Height="50" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,25,0,0"/>
+                        <TextBlock Text="Френч/втирка" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" TextAlignment="Center" Margin="10,15,10,0" Foreground="#333"/>
+                        <TextBlock Text="+500 ₽" FontSize="13" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+                        <TextBlock Text="~ 30 мин" FontSize="11" Foreground="Gray" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Width="200" Height="240" Margin="12" Background="White" CornerRadius="12" Cursor="Hand" MouseLeftButtonDown="Button_Ordersss_Click">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="6" ShadowDepth="1" Opacity="0.08"/>
+                    </Border.Effect>
+                    <StackPanel>
+                        <materialDesign:PackIcon Kind="BrushVariant" Width="50" Height="50" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,25,0,0"/>
+                        <TextBlock Text="Дизайн" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap" TextAlignment="Center" Margin="10,15,10,0" Foreground="#333"/>
+                        <TextBlock Text="от 300 ₽" FontSize="13" Foreground="#9575CD" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+                        <TextBlock Text="~ 30-120 мин" FontSize="11" Foreground="Gray" HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+            </WrapPanel>
+        </ScrollViewer>
+
+        <Border Grid.Row="2" Background="Transparent" Height="60">
+            <Button Click="Button_Back_Click" Style="{StaticResource BackButton}" HorizontalAlignment="Left" Margin="20,0,0,10">
+                ← Назад
+            </Button>
         </Border>
     </Grid>
 </Window>

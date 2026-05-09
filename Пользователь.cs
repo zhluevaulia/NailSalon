@@ -1,12 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace NailSalon
+﻿namespace NailSalon
 {
-    internal class Пользователь
+    public class Пользователь
     {
+        public int ID { get; set; }
+        public string Логин { get; set; }
+        public string Пароль { get; set; }
+        public string Роль { get; set; }
+        public int? СвязанныйID { get; set; }
     }
 }
