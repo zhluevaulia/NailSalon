@@ -1,0 +1,151 @@
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\NailSalon.exe.config
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\NailSalon.exe
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\NailSalon.pdb
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\MaterialDesignColors.dll
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\MaterialDesignThemes.Wpf.dll
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\Microsoft.Xaml.Behaviors.dll
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\MaterialDesignColors.pdb
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\MaterialDesignThemes.Wpf.pdb
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\MaterialDesignThemes.Wpf.xml
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\Microsoft.Xaml.Behaviors.xml
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.AssemblyReference.cache
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\App.g.cs
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\NailSalon_MarkupCompile.cache
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\NailSalon_MarkupCompile.lref
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\App.baml
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\NailSalon.g.resources
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\NailSalon.Properties.Resources.resources
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.GenerateResource.cache
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.CoreCompileInputs.cache
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.Up2Date
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\NailSalon.exe
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\NailSalon.pdb
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Client.g.cs
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Client.baml
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Master.g.cs
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Timetable.g.cs
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Master.baml
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Timetable.baml
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Materials.g.cs
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Materials.baml
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Main.g.cs
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Main.baml
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Order.g.cs
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Order.baml
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\EditingClient.g.cs
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\EditingMaster.g.cs
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\EditingClient.baml
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\EditingMaster.baml
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\Salon.db
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\EntityFramework.dll
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\EntityFramework.SqlServer.dll
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.dll
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.EF6.dll
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.Linq.dll
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\EntityFramework.xml
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\EntityFramework.SqlServer.xml
+E:\3 курс\модули\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.xml
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Wellcome.g.cs
+E:\3 курс\модули\NailSalon\NailSalon\obj\Debug\Wellcome.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\Salon.db
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\NailSalon.exe.config
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\NailSalon.exe
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\NailSalon.pdb
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\EntityFramework.dll
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\MaterialDesignColors.dll
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.dll
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\EntityFramework.xml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\MaterialDesignColors.pdb
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\MaterialDesignThemes.Wpf.pdb
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.xml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.AssemblyReference.cache
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Client.g.cs
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\EditingClient.g.cs
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\EditingMaster.g.cs
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Main.g.cs
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Order.g.cs
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Master.g.cs
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Materials.g.cs
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Timetable.g.cs
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Wellcome.g.cs
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\App.g.cs
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\NailSalon_MarkupCompile.cache
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\NailSalon_MarkupCompile.lref
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\App.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Client.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\EditingClient.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\EditingMaster.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Main.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Order.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Master.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Materials.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Timetable.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\Wellcome.baml
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\NailSalon.g.resources
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\NailSalon.Properties.Resources.resources
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.GenerateResource.cache
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.CoreCompileInputs.cache
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.Up2Date
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\NailSalon.exe
+C:\Users\010301\Downloads\NailSalon (2)\NailSalon\NailSalon\obj\Debug\NailSalon.pdb
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\Salon.db
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\NailSalon.exe.config
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\NailSalon.exe
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\NailSalon.pdb
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\EntityFramework.dll
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\MaterialDesignColors.dll
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.dll
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\EntityFramework.xml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\MaterialDesignColors.pdb
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\MaterialDesignThemes.Wpf.pdb
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\bin\Debug\System.Data.SQLite.xml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.AssemblyReference.cache
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon.exe.config
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Client.g.cs
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\EditingClient.g.cs
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\EditingMaster.g.cs
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Main.g.cs
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Order.g.cs
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Master.g.cs
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Materials.g.cs
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Timetable.g.cs
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Wellcome.g.cs
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\App.g.cs
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon_MarkupCompile.cache
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon_MarkupCompile.lref
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\App.baml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Client.baml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\EditingClient.baml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\EditingMaster.baml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Main.baml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Order.baml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Master.baml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Materials.baml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Timetable.baml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\Wellcome.baml
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon.g.resources
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon.Properties.Resources.resources
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.GenerateResource.cache
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.CoreCompileInputs.cache
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon.csproj.Up2Date
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon.exe
+C:\Users\zluev\Downloads\Вариант 4\Вариант 4\NailSalon\NailSalon\obj\Debug\NailSalon.pdb

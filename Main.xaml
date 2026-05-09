@@ -1,0 +1,92 @@
+﻿<Window x:Class="NailSalon.Main"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NailSalon"
+        mc:Ignorable="d"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        Style="{StaticResource MaterialDesignWindow}"
+        Title="Главная" Height="600" Width="1000" WindowStyle="ToolWindow">
+    <Grid Background="Gray">
+        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="20">
+            <StackPanel>
+                <Image Height="140" Width="180"/>
+                <TextBlock Text="Педикюр без покрытия" Height="50" Width="160" HorizontalAlignment="Center"/>
+                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
+                    <Button Click="Button_order_Click" Content="Записать"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="20">
+            <StackPanel>
+                <Image Height="140" Width="180"/>
+                <TextBlock Text="Педикюр + гель лак" Height="50" Width="160" HorizontalAlignment="Center"/>
+                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
+                    <Button Click="Button_o_Click" Content="Записать"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Top"  Margin="250,20,500,0">
+            <StackPanel>
+                <Image Height="140" Width="180"/>
+                <TextBlock Text="Маникюр без покрытия" Height="50" Width="160" HorizontalAlignment="Center"/>
+                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
+                    <Button Click="Button_orde_Click" Content="Записать"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Bottom" Margin="250 0 500 20">
+            <StackPanel>
+                <Image Height="140" Width="180"/>
+                <TextBlock Text="Наращивание" Height="50" Width="160" HorizontalAlignment="Center"/>
+                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
+                    <Button Click="Button_orders_Click" Content="Записать"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Top" Margin="500 20 250 0">
+            <StackPanel>
+                <Image Height="140" Width="180"/>
+                <TextBlock Text="Маникюр + гель лак" Height="50" Width="160" HorizontalAlignment="Center"/>
+                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
+                    <Button Click="Button_ord_Click" Content="Записать"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Bottom" Margin="500 0 250 20">
+            <StackPanel>
+                <Image Height="140" Width="180"/>
+                <TextBlock Text="Снятие" Height="50" Width="160" HorizontalAlignment="Center"/>
+                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
+                    <Button Click="Button_orderss_Click" Content="Записать"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Top" HorizontalAlignment="Right" Margin="20">
+            <StackPanel>
+                <Image Height="140" Width="180"/>
+                <TextBlock Text="Френч/втирка" Height="50" Width="160" HorizontalAlignment="Center"/>
+                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
+                    <Button Click="Button_or_Click" Content="Записать"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <Border Background="LightGray" Width="200" Height="250" Padding="10" VerticalAlignment="Bottom" HorizontalAlignment="Right" Margin="20">
+            <StackPanel>
+                <Image Height="140" Width="180"/>
+                <TextBlock Text="Дизайн" Height="50" Width="160" HorizontalAlignment="Center"/>
+                <Grid VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0">
+                    <Button Click="Button_Ordersss_Click" Content="Записать"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
